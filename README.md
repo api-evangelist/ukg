@@ -1,4 +1,4 @@
-# UKG (ukg)
+# UKG
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,177 +66,245 @@
 
 UKG (Ultimate Kronos Group) is an enterprise human capital management (HCM) and workforce management platform serving over 80,000 organizations worldwide. The UKG Pro suite includes HCM APIs for employee data, payroll, benefits, and personnel actions, plus WFM APIs for time and labor management, scheduling, accruals, and attendance. The UKG Developer Hub provides REST APIs, webhook subscriptions, and People Fabric APIs for building HR integrations, payroll connectors, and workforce analytics applications.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/ukg/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/ukg/refs/heads/main/apis.yml)
+**Areas:** HCM · Workforce Management · Human Resources · Payroll · Time and Attendance · Benefits · Scheduling · Employee Benefits
 
-## Scope
+## UKG on APIs.io
 
-- **Type:** Index
+Everything profiled for UKG is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/ukg/](https://apis.io/providers/ukg/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (9)
 
-- Human Capital Management
-- HCM
-- Workforce Management
-- HR
-- Payroll
-- Time and Attendance
-- Benefits
-- Scheduling
+- [UKG HR Service Delivery API](https://apis.io/apis/ukg/ukg-hr-service-delivery-api/) — The UKG HR Service Delivery API (formerly People Doc) provides access to employee request management, knowledge portal content, process automation, document…
+- [UKG Accruals API](https://apis.io/apis/ukg/ukg-accruals-api/) — Accrual balances and transactions
+- [UKG Benefits API](https://apis.io/apis/ukg/ukg-benefits-api/) — Benefits enrollment and plan information
+- [UKG Employees API](https://apis.io/apis/ukg/ukg-employees-api/) — Employee records and demographic data
+- [UKG Organization API](https://apis.io/apis/ukg/ukg-organization-api/) — Departments, locations, and cost centers
+- [UKG Payroll API](https://apis.io/apis/ukg/ukg-payroll-api/) — Payroll data and check history
+- [UKG Personnel Actions API](https://apis.io/apis/ukg/ukg-personnel-actions-api/) — Job changes, status changes, and employment actions
+- [UKG Scheduling API](https://apis.io/apis/ukg/ukg-scheduling-api/) — Shifts, schedules, and schedule management
+- [UKG Timekeeping API](https://apis.io/apis/ukg/ukg-timekeeping-api/) — Punches, time entries, and timecards
 
-## Timestamps
+### Published properties
 
-- **Created:** 2025-02-08
-- **Modified:** 2026-05-19
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Arazzo workflows (12)
 
-### UKG Pro HCM API
+Multi-step workflows that chain operations into a business task.
 
-The UKG Pro HCM API provides programmatic access to human capital management data including employees, personnel actions, benefits, payroll, performance, and organizational structure. Uses Basic Authentication with service account credentials and tenant-specific API keys. Enables integrations with HR systems, payroll processors, benefits administrators, and workforce analytics platforms.
+- [UKG Pro HCM Benefits Enrollment Audit](https://apis.io/arazzos/ukg/ukg-benefits-enrollment-audit-workflow/)
+- [UKG Pro WFM Clock In and Verify](https://apis.io/arazzos/ukg/ukg-clock-in-and-verify-workflow/)
+- [UKG Cross-System Employee Reconcile](https://apis.io/arazzos/ukg/ukg-cross-system-employee-reconcile-workflow/)
+- [UKG Pro WFM Daily Attendance Reconcile](https://apis.io/arazzos/ukg/ukg-daily-attendance-reconcile-workflow/)
+- [UKG Pro HCM Employee 360 Profile](https://apis.io/arazzos/ukg/ukg-employee-360-profile-workflow/)
+- [UKG Pro HCM Employee Roster Bootstrap](https://apis.io/arazzos/ukg/ukg-employee-roster-bootstrap-workflow/)
+- [UKG Pro HCM New Hire Org Placement](https://apis.io/arazzos/ukg/ukg-new-hire-org-placement-workflow/)
+- [UKG Pro HCM Payroll Statement Review](https://apis.io/arazzos/ukg/ukg-payroll-statement-review-workflow/)
+- [UKG Pro WFM PTO Balance and Schedule Check](https://apis.io/arazzos/ukg/ukg-pto-balance-and-schedule-workflow/)
+- [UKG Pro WFM Schedule Coverage Check](https://apis.io/arazzos/ukg/ukg-schedule-coverage-check-workflow/)
+- [UKG Pro HCM Submit Personnel Change](https://apis.io/arazzos/ukg/ukg-submit-personnel-change-workflow/)
+- [UKG Pro WFM Timecard Period Review](https://apis.io/arazzos/ukg/ukg-timecard-period-review-workflow/)
 
-- **Human URL:** [https://developer.ukg.com/hcm/reference/welcome-to-the-ukg-pro-api](https://developer.ukg.com/hcm/reference/welcome-to-the-ukg-pro-api)
-- **Base URL:** `https://service.ultipro.com`
+#### Agentic access (1)
 
-#### Tags
+Which operations an agent can call, which act, and which need a human in the loop.
 
-- HCM
-- Employees
-- Payroll
-- Benefits
-- Personnel Actions
+- [Ukg Agentic Access](https://apis.io/agentic-access/ukg/ukg-agentic-access/)
 
-#### Properties
+#### JSON Schema (18)
 
-- [Documentation](https://developer.ukg.com/hcm/reference/welcome-to-the-ukg-pro-api)
-- [OpenAPI](openapi/ukg-pro-hcm-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ukg-pro-hcm.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ukg-pro-hcm.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/pro-hcm-employee-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-employee-job-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-pay-rate-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-benefits-election-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-department-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-location-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-pay-statement-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-direct-deposit-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-personnel-change-request-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-personnel-change-response-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-employee-list-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-hcm-employee-id-list-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/pro-hcm-employee-structure.json)
-- [JSON Structure](json-structure/pro-hcm-employee-job-structure.json)
-- [JSON Structure](json-structure/pro-hcm-pay-rate-structure.json)
-- [JSON Structure](json-structure/pro-hcm-benefits-election-structure.json)
-- [JSON Structure](json-structure/pro-hcm-department-structure.json)
-- [JSON Structure](json-structure/pro-hcm-location-structure.json)
-- [JSON Structure](json-structure/pro-hcm-pay-statement-structure.json)
-- [JSON Structure](json-structure/pro-hcm-direct-deposit-structure.json)
-- [JSON Structure](json-structure/pro-hcm-personnel-change-request-structure.json)
-- [JSON Structure](json-structure/pro-hcm-personnel-change-response-structure.json)
-- [JSON Structure](json-structure/pro-hcm-employee-list-structure.json)
-- [JSON Structure](json-structure/pro-hcm-employee-id-list-structure.json)
-- [J S O N L D Context](json-ld/ukg-pro-hcm-context.jsonld)
-- [Example](examples/pro-hcm-employee-example.json)
-- [Example](examples/pro-hcm-employee-job-example.json)
-- [Example](examples/pro-hcm-pay-rate-example.json)
-- [Example](examples/pro-hcm-benefits-election-example.json)
-- [Example](examples/pro-hcm-department-example.json)
-- [Example](examples/pro-hcm-location-example.json)
-- [Example](examples/pro-hcm-pay-statement-example.json)
-- [Example](examples/pro-hcm-direct-deposit-example.json)
-- [Example](examples/pro-hcm-personnel-change-request-example.json)
-- [Example](examples/pro-hcm-personnel-change-response-example.json)
-- [Example](examples/pro-hcm-employee-list-example.json)
-- [Example](examples/pro-hcm-employee-id-list-example.json)
+The data models the API reads and writes.
 
-### UKG Pro Workforce Management API
+- [BenefitsElection](https://apis.io/schemas/ukg/pro-hcm-benefits-election/)
+- [Department](https://apis.io/schemas/ukg/pro-hcm-department/)
+- [DirectDeposit](https://apis.io/schemas/ukg/pro-hcm-direct-deposit/)
+- [Employee](https://apis.io/schemas/ukg/pro-hcm-employee/)
+- [EmployeeIdList](https://apis.io/schemas/ukg/pro-hcm-employee-id-list/)
+- [EmployeeJob](https://apis.io/schemas/ukg/pro-hcm-employee-job/)
+- [EmployeeList](https://apis.io/schemas/ukg/pro-hcm-employee-list/)
+- [Location](https://apis.io/schemas/ukg/pro-hcm-location/)
+- [PayRate](https://apis.io/schemas/ukg/pro-hcm-pay-rate/)
+- [PayStatement](https://apis.io/schemas/ukg/pro-hcm-pay-statement/)
+- [PersonnelChangeRequest](https://apis.io/schemas/ukg/pro-hcm-personnel-change-request/)
+- [PersonnelChangeResponse](https://apis.io/schemas/ukg/pro-hcm-personnel-change-response/)
+- [AccrualBalance](https://apis.io/schemas/ukg/pro-wfm-accrual-balance/)
+- [Punch](https://apis.io/schemas/ukg/pro-wfm-punch/)
+- [PunchRequest](https://apis.io/schemas/ukg/pro-wfm-punch-request/)
+- [Shift](https://apis.io/schemas/ukg/pro-wfm-shift/)
+- [Timecard](https://apis.io/schemas/ukg/pro-wfm-timecard/)
+- [WfmEmployee](https://apis.io/schemas/ukg/pro-wfm-wfm-employee/)
 
-The UKG Pro WFM API provides programmatic access to time and labor management data including punches, shifts, schedules, accruals, and attendance. Supports timekeeping, scheduling, and compliance workflows for hourly and salaried employees. Uses OAuth 2.0 with tenant API keys.
+#### JSON Structure (18)
 
-- **Human URL:** [https://developer.ukg.com/wfm/reference/welcome-to-the-ukg-pro-workforce-management-api](https://developer.ukg.com/wfm/reference/welcome-to-the-ukg-pro-workforce-management-api)
-- **Base URL:** `https://api.ultipro.com/workforce/v1`
+Data models expressed in JSON Structure.
 
-#### Tags
+- [Pro Hcm Benefits Election Structure](https://apis.io/json-structure/ukg/pro-hcm-benefits-election-structure/)
+- [Pro Hcm Department Structure](https://apis.io/json-structure/ukg/pro-hcm-department-structure/)
+- [Pro Hcm Direct Deposit Structure](https://apis.io/json-structure/ukg/pro-hcm-direct-deposit-structure/)
+- [Pro Hcm Employee Id List Structure](https://apis.io/json-structure/ukg/pro-hcm-employee-id-list-structure/)
+- [Pro Hcm Employee Job Structure](https://apis.io/json-structure/ukg/pro-hcm-employee-job-structure/)
+- [Pro Hcm Employee List Structure](https://apis.io/json-structure/ukg/pro-hcm-employee-list-structure/)
+- [Pro Hcm Employee Structure](https://apis.io/json-structure/ukg/pro-hcm-employee-structure/)
+- [Pro Hcm Location Structure](https://apis.io/json-structure/ukg/pro-hcm-location-structure/)
+- [Pro Hcm Pay Rate Structure](https://apis.io/json-structure/ukg/pro-hcm-pay-rate-structure/)
+- [Pro Hcm Pay Statement Structure](https://apis.io/json-structure/ukg/pro-hcm-pay-statement-structure/)
+- [Pro Hcm Personnel Change Request Structure](https://apis.io/json-structure/ukg/pro-hcm-personnel-change-request-structure/)
+- [Pro Hcm Personnel Change Response Structure](https://apis.io/json-structure/ukg/pro-hcm-personnel-change-response-structure/)
+- [Pro Wfm Accrual Balance Structure](https://apis.io/json-structure/ukg/pro-wfm-accrual-balance-structure/)
+- [Pro Wfm Punch Request Structure](https://apis.io/json-structure/ukg/pro-wfm-punch-request-structure/)
+- [Pro Wfm Punch Structure](https://apis.io/json-structure/ukg/pro-wfm-punch-structure/)
+- [Pro Wfm Shift Structure](https://apis.io/json-structure/ukg/pro-wfm-shift-structure/)
+- [Pro Wfm Timecard Structure](https://apis.io/json-structure/ukg/pro-wfm-timecard-structure/)
+- [Pro Wfm Wfm Employee Structure](https://apis.io/json-structure/ukg/pro-wfm-wfm-employee-structure/)
 
-- Workforce Management
-- Time and Attendance
-- Scheduling
-- Accruals
-- Timekeeping
+#### JSON-LD (2)
 
-#### Properties
+Linked-data contexts for the provider's vocabulary.
 
-- [Documentation](https://developer.ukg.com/wfm/reference/welcome-to-the-ukg-pro-workforce-management-api)
-- [OpenAPI](openapi/ukg-pro-wfm-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/ukg-pro-wfm.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ukg-pro-wfm.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/pro-wfm-wfm-employee-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-wfm-timecard-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-wfm-punch-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-wfm-punch-request-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-wfm-accrual-balance-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/pro-wfm-shift-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Structure](json-structure/pro-wfm-wfm-employee-structure.json)
-- [JSON Structure](json-structure/pro-wfm-timecard-structure.json)
-- [JSON Structure](json-structure/pro-wfm-punch-structure.json)
-- [JSON Structure](json-structure/pro-wfm-punch-request-structure.json)
-- [JSON Structure](json-structure/pro-wfm-accrual-balance-structure.json)
-- [JSON Structure](json-structure/pro-wfm-shift-structure.json)
-- [J S O N L D Context](json-ld/ukg-pro-wfm-context.jsonld)
-- [Example](examples/pro-wfm-wfm-employee-example.json)
-- [Example](examples/pro-wfm-timecard-example.json)
-- [Example](examples/pro-wfm-punch-example.json)
-- [Example](examples/pro-wfm-punch-request-example.json)
-- [Example](examples/pro-wfm-accrual-balance-example.json)
-- [Example](examples/pro-wfm-shift-example.json)
+- [Ukg Pro Hcm Context](https://apis.io/jsonld/ukg/ukg-pro-hcm-context/)
+- [Ukg Pro Wfm Context](https://apis.io/jsonld/ukg/ukg-pro-wfm-context/)
 
-### UKG HR Service Delivery API
+#### Vocabulary (1)
 
-The UKG HR Service Delivery API (formerly People Doc) provides access to employee request management, knowledge portal content, process automation, document storage, and compliance workflows. Enables HR case management integrations and employee self-service applications.
+The provider's domain terms, defined.
 
-- **Human URL:** [https://doc.people-doc.com/api/?urls.primaryName=Client](https://doc.people-doc.com/api/?urls.primaryName=Client)
-- **Base URL:** `https://api.people-doc.com`
+- [Ukg Vocabulary](https://apis.io/vocabularies/ukg/ukg-vocabulary/)
 
-#### Tags
+#### Examples (18)
 
-- HR Service Delivery
-- Case Management
-- Document Management
-- Employee Requests
+Example requests and responses.
 
-#### Properties
+- [Pro Hcm Benefits Election Example](https://apis.io/examples/ukg/pro-hcm-benefits-election-example/)
+- [Pro Hcm Department Example](https://apis.io/examples/ukg/pro-hcm-department-example/)
+- [Pro Hcm Direct Deposit Example](https://apis.io/examples/ukg/pro-hcm-direct-deposit-example/)
+- [Pro Hcm Employee Example](https://apis.io/examples/ukg/pro-hcm-employee-example/)
+- [Pro Hcm Employee Id List Example](https://apis.io/examples/ukg/pro-hcm-employee-id-list-example/)
+- [Pro Hcm Employee Job Example](https://apis.io/examples/ukg/pro-hcm-employee-job-example/)
+- [Pro Hcm Employee List Example](https://apis.io/examples/ukg/pro-hcm-employee-list-example/)
+- [Pro Hcm Location Example](https://apis.io/examples/ukg/pro-hcm-location-example/)
+- [Pro Hcm Pay Rate Example](https://apis.io/examples/ukg/pro-hcm-pay-rate-example/)
+- [Pro Hcm Pay Statement Example](https://apis.io/examples/ukg/pro-hcm-pay-statement-example/)
+- [Pro Hcm Personnel Change Request Example](https://apis.io/examples/ukg/pro-hcm-personnel-change-request-example/)
+- [Pro Hcm Personnel Change Response Example](https://apis.io/examples/ukg/pro-hcm-personnel-change-response-example/)
+- [Pro Wfm Accrual Balance Example](https://apis.io/examples/ukg/pro-wfm-accrual-balance-example/)
+- [Pro Wfm Punch Example](https://apis.io/examples/ukg/pro-wfm-punch-example/)
+- [Pro Wfm Punch Request Example](https://apis.io/examples/ukg/pro-wfm-punch-request-example/)
+- [Pro Wfm Shift Example](https://apis.io/examples/ukg/pro-wfm-shift-example/)
+- [Pro Wfm Timecard Example](https://apis.io/examples/ukg/pro-wfm-timecard-example/)
+- [Pro Wfm Wfm Employee Example](https://apis.io/examples/ukg/pro-wfm-wfm-employee-example/)
 
-- [Documentation](https://doc.people-doc.com/api/?urls.primaryName=Client)
-- [API Reference](https://doc.people-doc.com/client/api/index-v2.html)
-- [Postman Collection](collections/ukg-pro-hcm.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ukg-pro-hcm.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/ukg-pro-wfm.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/ukg-pro-wfm.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
+#### Collections (12)
 
-## Common Properties
+Postman and Open Collection request collections.
 
-- [Arazzo Workflows](arazzo/) — [Arazzo Specification](https://spec.openapis.org/arazzo/latest.html)
-- [GitHub Organization](https://github.com/ultimatesoftware)
-- [LinkedIn](https://www.linkedin.com/company/ukg)
+- [UKG Pro HCM Accruals API](https://apis.io/collections/ukg/open-ukg-accruals-api/)
+- [UKG Pro HCM Accruals Benefits API](https://apis.io/collections/ukg/open-ukg-benefits-api/)
+- [UKG Pro HCM Accruals Employees API](https://apis.io/collections/ukg/open-ukg-employees-api/)
+- [UKG Pro HCM Accruals Organization API](https://apis.io/collections/ukg/open-ukg-organization-api/)
+- [UKG Pro HCM Accruals Payroll API](https://apis.io/collections/ukg/open-ukg-payroll-api/)
+- [UKG Pro HCM Accruals Personnel Actions API](https://apis.io/collections/ukg/open-ukg-personnel-actions-api/)
+- [UKG Pro HCM API](https://apis.io/collections/ukg/open-ukg-pro-hcm/)
+- [UKG Pro Workforce Management API](https://apis.io/collections/ukg/open-ukg-pro-wfm/)
+- [UKG Pro HCM Accruals Scheduling API](https://apis.io/collections/ukg/open-ukg-scheduling-api/)
+- [UKG Pro HCM Accruals Timekeeping API](https://apis.io/collections/ukg/open-ukg-timekeeping-api/)
+- [UKG Pro HCM API](https://apis.io/collections/ukg/postman-ukg-pro-hcm/)
+- [UKG Pro Workforce Management API](https://apis.io/collections/ukg/postman-ukg-pro-wfm/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [UKG — jsonschema rules](https://apis.io/rules/ukg/ukg-jsonschema-spectral-rules/)
+- [UKG API Rules](https://apis.io/rules/ukg/ukg-spectral-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Ukg Authentication](https://apis.io/security/ukg/ukg-authentication/)
+- [Ukg Domain Security](https://apis.io/security/ukg/ukg-domain-security/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Ukg Plans Pricing](https://apis.io/plans/ukg/ukg-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Ukg Rate Limits](https://apis.io/rate-limits/ukg/ukg-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Ukg Finops](https://apis.io/finops/ukg/ukg-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
 - [Website](https://www.ukg.com)
 - [Documentation](https://developer.ukg.com)
-- [Portal](https://developer.ukg.com)
-- [Blog](https://www.ukg.com/blog)
+- [Getting started](https://developer.ukg.com/general/docs/getting-started)
 - [Pricing](https://www.ukg.com/pricing)
-- [Terms of Service](https://www.ukg.com/legal/terms)
-- [Privacy Policy](https://www.ukg.com/legal/privacy-policy)
 - [Support](https://support.ukg.com)
-- [Getting Started](https://developer.ukg.com/general/docs/getting-started)
-- [Authentication](https://developer.ukg.com/hcm/docs/authentication)
-- [Sign Up](https://www.ukg.com/contact-us)
-- [Spectral Rules](rules/ukg-spectral-rules.yml)
-- [Vocabulary](vocabulary/ukg-vocabulary.yaml)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Solutions](undefined)
+- [Blog](https://www.ukg.com/blog)
+- [Terms of service](https://www.ukg.com/legal/terms)
+- [Privacy policy](https://www.ukg.com/legal/privacy-policy)
+- [GitHub](https://github.com/ultimatesoftware)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
+**Kin Score 30.5** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.4 |
+| Contract quality | 30.5 |
+| Contract governance | 27.3 |
+| Operational transparency | 7.9 |
+| Developer ergonomics | 44.0 |
+| Access clarity | 18.4 |
+
+**Agent readiness 22.9** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 16.7** — Employment & Payroll
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ukg/](https://apis.io/providers/ukg/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for UKG: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/ukg/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
