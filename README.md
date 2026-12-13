@@ -77,12 +77,12 @@ Everything profiled for UKG is published on APIs.io rather than in this reposito
 - [UKG HR Service Delivery API](https://apis.io/apis/ukg/ukg-hr-service-delivery-api/) — The UKG HR Service Delivery API (formerly People Doc) provides access to employee request management, knowledge portal content, process automation, document…
 - [UKG Accruals API](https://apis.io/apis/ukg/ukg-accruals-api/) — Accrual balances and transactions
 - [UKG Benefits API](https://apis.io/apis/ukg/ukg-benefits-api/) — Benefits enrollment and plan information
-- [UKG Employees API](https://apis.io/apis/ukg/ukg-employees-api/) — Employee records and demographic data
 - [UKG Organization API](https://apis.io/apis/ukg/ukg-organization-api/) — Departments, locations, and cost centers
 - [UKG Payroll API](https://apis.io/apis/ukg/ukg-payroll-api/) — Payroll data and check history
 - [UKG Personnel Actions API](https://apis.io/apis/ukg/ukg-personnel-actions-api/) — Job changes, status changes, and employment actions
 - [UKG Scheduling API](https://apis.io/apis/ukg/ukg-scheduling-api/) — Shifts, schedules, and schedule management
 - [UKG Timekeeping API](https://apis.io/apis/ukg/ukg-timekeeping-api/) — Punches, time entries, and timecards
+- [UKG Employees API](https://apis.io/apis/ukg/ukg-employees-api/) — Employee records and demographic data
 
 ### Published properties
 
@@ -105,11 +105,17 @@ Multi-step workflows that chain operations into a business task.
 - [UKG Pro HCM Submit Personnel Change](https://apis.io/arazzos/ukg/ukg-submit-personnel-change-workflow/)
 - [UKG Pro WFM Timecard Period Review](https://apis.io/arazzos/ukg/ukg-timecard-period-review-workflow/)
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Ukg Webhooks](https://apis.io/asyncapis/ukg/ukg-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Ukg Agentic Access](https://apis.io/agentic-access/ukg/ukg-agentic-access/)
+- [UKG Agentic Access](https://apis.io/agentic-access/ukg/ukg-agentic-access/)
 
 #### JSON Schema (18)
 
@@ -157,10 +163,11 @@ Data models expressed in JSON Structure.
 - [Pro Wfm Timecard Structure](https://apis.io/json-structure/ukg/pro-wfm-timecard-structure/)
 - [Pro Wfm Wfm Employee Structure](https://apis.io/json-structure/ukg/pro-wfm-wfm-employee-structure/)
 
-#### JSON-LD (2)
+#### JSON-LD (3)
 
 Linked-data contexts for the provider's vocabulary.
 
+- [Ukg Context](https://apis.io/jsonld/ukg/ukg-context/)
 - [Ukg Pro Hcm Context](https://apis.io/jsonld/ukg/ukg-pro-hcm-context/)
 - [Ukg Pro Wfm Context](https://apis.io/jsonld/ukg/ukg-pro-wfm-context/)
 
@@ -210,37 +217,52 @@ Postman and Open Collection request collections.
 - [UKG Pro HCM API](https://apis.io/collections/ukg/postman-ukg-pro-hcm/)
 - [UKG Pro Workforce Management API](https://apis.io/collections/ukg/postman-ukg-pro-wfm/)
 
-#### Governance rules (2)
+#### Overlays (8)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [UKG Accruals Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-accruals-api-phrasing-overlay/)
+- [UKG Benefits Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-benefits-api-phrasing-overlay/)
+- [UKG Employees Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-employees-api-phrasing-overlay/)
+- [UKG Organization Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-organization-api-phrasing-overlay/)
+- [UKG Payroll Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-payroll-api-phrasing-overlay/)
+- [UKG Personnel Actions Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-personnel-actions-api-phrasing-overlay/)
+- [UKG Scheduling Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-scheduling-api-phrasing-overlay/)
+- [UKG Timekeeping Api Phrasing Overlay](https://apis.io/overlays/ukg/ukg-timekeeping-api-phrasing-overlay/)
+
+#### Governance rules (3)
 
 Spectral rulesets for the provider's contracts.
 
 - [UKG — jsonschema rules](https://apis.io/rules/ukg/ukg-jsonschema-spectral-rules/)
+- [UKG API Rules](https://apis.io/rules/ukg/ukg-rules/)
 - [UKG API Rules](https://apis.io/rules/ukg/ukg-spectral-rules/)
 
-#### Security (2)
+#### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Ukg Authentication](https://apis.io/security/ukg/ukg-authentication/)
-- [Ukg Domain Security](https://apis.io/security/ukg/ukg-domain-security/)
+- [UKG Authentication](https://apis.io/security/ukg/ukg-authentication/)
+- [UKG Domain Security](https://apis.io/security/ukg/ukg-domain-security/)
+- [UKG Vulnerability Disclosure](https://apis.io/security/ukg/ukg-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Ukg Plans Pricing](https://apis.io/plans/ukg/ukg-plans-pricing/)
+- [UKG Plans Pricing](https://apis.io/plans/ukg/ukg-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Ukg Rate Limits](https://apis.io/rate-limits/ukg/ukg-rate-limits/)
+- [UKG Rate Limits](https://apis.io/rate-limits/ukg/ukg-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Ukg Finops](https://apis.io/finops/ukg/ukg-finops/)
+- [UKG Finops](https://apis.io/finops/ukg/ukg-finops/)
 
 ## Where to find this API
 
@@ -248,28 +270,32 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.ukg.com)
 - [Documentation](https://developer.ukg.com)
-- [Getting started](https://developer.ukg.com/general/docs/getting-started)
-- [Pricing](https://www.ukg.com/pricing)
+- [Getting started](https://developer.ukg.com/talk/docs/quick-start)
+- [API reference](https://developer.ukg.com/talk/reference/welcome-to-the-ukg-talk-api)
+- [Pricing](https://www.ukg.com/products/ukg-ready/plans)
+- [Sign up](https://aspire.ukg.com/event/Aspire2027/register)
 - [Support](https://support.ukg.com)
+- [Changelog](https://developer.ukg.com/general/changelog)
 - [Blog](https://www.ukg.com/blog)
-- [Terms of service](https://www.ukg.com/legal/terms)
-- [Privacy policy](https://www.ukg.com/legal/privacy-policy)
+- [Security](https://hackerone.com/ukg_vdp)
+- [Terms of service](https://www.ukg.com/terms-of-use)
+- [Privacy policy](https://www.ukg.com/privacy)
 - [GitHub](https://github.com/ultimatesoftware)
 
 ## API Evangelist rating
 
-**Kin Score 30.5** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 31.4** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 30.5 |
+| Contract quality | 34.7 |
 | Contract governance | 27.3 |
-| Operational transparency | 7.9 |
-| Developer ergonomics | 44.0 |
-| Access clarity | 18.4 |
+| Operational transparency | 9.5 |
+| Developer ergonomics | 50.0 |
+| Access clarity | 14.9 |
 
-**Agent readiness 22.9** — agent-aware
+**Agent readiness 23.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -292,8 +318,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Employment & Payroll
+**Regulatory alignment 10.8** — Employment & Payroll
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/ukg/](https://apis.io/providers/ukg/).
 
